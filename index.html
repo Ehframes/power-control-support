@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy and support information for Power Control, an iPhone and iPad app for TRENDnet TPI-06 power distribution units.">
+  <title>Power Control — Privacy &amp; Support</title>
+  <style>
+    :root { color-scheme: light dark; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    body { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    h1, h2 { line-height: 1.2; }
+    h1 { margin-bottom: .25rem; }
+    .muted { color: #777; }
+    section { margin-top: 2.25rem; }
+    a { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Power Control</h1>
+    <p class="muted">Privacy and support</p>
+  </header>
+  <main>
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <p><strong>Last updated: December 23, 2026</strong></p>
+      <p>Power Control is an iPhone and iPad app for monitoring and controlling TRENDnet TPI-06 power distribution units (PDUs). This policy describes information handled by the app.</p>
+      <h3>Information stored on your device</h3>
+      <p>You may enter PDU network addresses, credential profile names and usernames, passwords, PDU assignments, outlet names, widget selections, and control preferences. Passwords are stored in Apple Keychain. Other configuration and status information is stored in the app’s local storage and its shared container for the Power Control widget.</p>
+      <h3>Information sent to your PDUs</h3>
+      <p>In live mode, Power Control connects directly to the PDU addresses you configure on your local network or VPN. It sends credentials to those PDUs to authenticate and requests outlet states, names, electrical readings, and configured delays. When controls are unlocked, an outlet action you initiate is sent to the selected PDU. The TRENDnet API used by this app communicates over HTTP, so use it only on a trusted local network or VPN. These communications stay between your device and your PDU; Power Control does not send them to a developer-operated service.</p>
+      <p>Simulation mode uses local sample data and makes no PDU network requests.</p>
+      <h3>Collection, analytics, and sharing</h3>
+      <p>The app does not operate a developer-hosted account service, advertising service, analytics service, or cloud backend. The app does not collect data for the developer or share app data with analytics or advertising partners.</p>
+      <h3>Retention and deletion</h3>
+      <p>Your PDU configuration, preferences, and widget selections stay on your device until you change or remove them. Remove a credential profile in Power Control Settings to delete the credentials stored for that profile. You can remove PDU entries and outlet selections in the app. No developer account or server-side profile exists to delete.</p>
+      <h3>Children</h3>
+      <p>Power Control is a utility for configuring and operating network-connected electrical equipment. It is not directed to children.</p>
+      <h3>Contact</h3>
+      <p>For privacy questions, contact <a href="mailto:Powercontrol@loopfree.ca">Powercontrol@loopfree.ca</a>.</p>
+    </section>
+    <section id="support">
+      <h2>Support</h2>
+      <p>Power Control monitors and controls TRENDnet TPI-06 PDUs over your local network or VPN.</p>
+      <ul>
+        <li>Start in Simulation mode to explore without connecting to hardware.</li>
+        <li>For live monitoring, add a credential profile in Settings and assign it to each PDU.</li>
+        <li>Confirm that your iPhone or iPad can reach each PDU on your local network or VPN.</li>
+        <li>Use <strong>Test</strong> beside a PDU in Settings to check connection and authentication.</li>
+        <li>Tap <strong>Unlock</strong>, then tap an outlet to change power. Controls automatically re-lock.</li>
+        <li>Add the PDU Outlets widget and select individual outlets in its configuration.</li>
+      </ul>
+      <p>For help, email <a href="mailto:Powercontrol@loopfree.ca">Powercontrol@loopfree.ca</a>. Include the app version, iOS or iPadOS version, and a description of the issue. Do not send PDU passwords or Keychain exports.</p>
+    </section>
+  </main>
+</body>
+</html>
